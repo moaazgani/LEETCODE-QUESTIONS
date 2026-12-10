@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/0002-add-two-numbers) |
 | [3871-count-commas-in-range-ii](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/0142-linked-list-cycle-ii) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/moaazgani/LEETCODE-QUESTIONS/tree/master/0143-reorder-list) |
 ## Dynamic Programming
 |  |
